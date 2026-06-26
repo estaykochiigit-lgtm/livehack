@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homo Sapiens: Мануал | VIP-Услуги</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="header">
+        <h1>💸 VIP-Услуги «Homo Sapiens»</h1>
+        <p>Хватит делать базовые вещи бесплатно. Плати профессионалам.</p>
+    </div>
+
+    <div class="services-container">
+        <div class="service-card">
+            <div class="service-image img-water">💧</div>
+            <div class="service-title">Услуга: Пить воду</div>
+            <div class="service-desc">Научим пить мелкими глотками, а не заливать в себя как в сухую землю. Минус отеки утром.</div>
+            <div class="service-price">100 ₸</div>
+            <button class="btn-buy" onclick="openOrder('Пить воду', '100 ₸', '💧')">Заказать</button>
+        </div>
+
+        <div class="service-card">
+            <div class="service-image img-fart">💨</div>
+            <div class="service-title">Услуга: Пукание</div>
+            <div class="service-desc">Профессиональный сброс давления без шума, вреда для здоровья и косых взглядов коллег.</div>
+            <div class="service-price">200 ₸</div>
+            <button class="btn-buy" onclick="openOrder('Пукание', '200 ₸', '💨')">Заказать</button>
+        </div>
+
+        <div class="service-card">
+            <div class="service-image img-poop">💩</div>
+            <div class="service-title">Услуга: VIP Какание</div>
+            <div class="service-desc">Полная настройка геометрии тела (35 градусов). Подставка под ноги идет в комплекте мысленно.</div>
+            <div class="service-price">500 ₸</div>
+            <button class="btn-buy" onclick="openOrder('VIP Какание', '500 ₸', '💩')">Заказать</button>
+        </div>
+
+        <div class="service-card">
+            <div class="service-image img-breathe">😮‍💨</div>
+            <div class="service-title">Правильный вдох</div>
+            <div class="service-desc">Дыхание животом, а не плечами. Кислород хлынет в мозг, ты наконец-то начнешь соображать!</div>
+            <div class="service-price">150 ₸</div>
+            <button class="btn-buy" onclick="openOrder('Правильный вдох', '150 ₸', '😮‍💨')">Заказать</button>
+        </div>
+
+        <div class="service-card">
+            <div class="service-image img-blink">👀</div>
+            <div class="service-title">Анти-сухой морг</div>
+            <div class="service-desc">Специальный курс моргания для тех, кто залипает в телефон по 12 часов. Спасаем твои глаза.</div>
+            <div class="service-price">300 ₸</div>
+            <button class="btn-buy" onclick="openOrder('Анти-сухой морг', '300 ₸', '👀')">Заказать</button>
+        </div>
+
+        <div class="service-card">
+            <div class="service-image img-sleep">😴</div>
+            <div class="service-title">Сон без затупов</div>
+            <div class="service-desc">Инструкция: как лечь в 22:00 и уснуть сразу, а не смотреть мемы про капибар до 4 утра.</div>
+            <div class="service-price">1 000 ₸</div>
+            <button class="btn-buy" onclick="openOrder('Сон без затупов', '1 000 ₸', '😴')">Заказать</button>
+        </div>
+    </div>
+
+    <div class="contacts-section">
+        <h2>📥 Как оплатить и получить мануал?</h2>
+        <p>1. Нажми "Заказать" на любой услуге, чтобы увидеть реквизиты.</p>
+        <p>2. Переведи сумму на Kaspi.</p>
+        <p>3. Скинь скриншот чека в WhatsApp, и мы сразу вышлем тебе секретный гайд!</p>
+        
+        <div class="contacts-links">
+            <a href="https://wa.me/77085296740" target="_blank" class="contact-btn wa">💬 Написать в WhatsApp</a>
+        </div>
+    </div>
+
+    <div class="modal" id="orderModal">
+        <div class="modal-content">
+            <div class="modal-icon" id="modalIcon">💧</div>
+            <div class="modal-title" id="modalTitle">Название услуги</div>
+            
+            <div class="payment-info">
+                <p>К оплате: <strong id="modalPrice" style="color: #2e7d32; font-size: 1.3rem;">0 ₸</strong></p>
+                <hr style="margin: 15px 0; border: 0; border-top: 1px solid #eee;">
+                <p><strong>Реквизиты для перевода (Kaspi):</strong></p>
+                <p style="font-size: 1.1rem; background: #fff3e0; padding: 10px; border-radius: 8px; margin: 10px 0; font-weight: bold; color: #e65100; text-align: center;">
+                    +7 (708) 529-67-40
+                </p>
+                <p style="font-size: 0.9rem; color: #555; text-align: center;">После перевода нажмите кнопку ниже и отправьте скриншот в чат!</p>
+            </div>
+
+            <a id="chatLink" href="https://wa.me/77085296740" target="_blank" class="btn-buy" style="text-decoration: none; margin-top: 15px;">Отправить чек в WhatsApp</a>
+            <button class="btn-close" onclick="closeOrder()">Закрыть</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
